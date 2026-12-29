@@ -1,6 +1,7 @@
 from .ai_mind_tool.ai_mind_tool import AIMindTool
 from .apify_actors_tool.apify_actors_tool import ApifyActorsTool
 from .arxiv_paper_tool.arxiv_paper_tool import ArxivPaperTool
+from .battle_training_tool.battle_training_tool import BattleTrainingTool
 from .brave_search_tool.brave_search_tool import BraveSearchTool
 from .brightdata_tool import (
     BrightDataDatasetTool,
